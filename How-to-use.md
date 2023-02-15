@@ -42,3 +42,9 @@ well.
 * Default is 0.5, increasing the value high enough will fully open the left eye and lowering will do vise versa.
 * L_R Offset is used to get and in-between of being fully opened and the opposite eye 
 
+## Demonstration 
+
+https://user-images.githubusercontent.com/125368730/218945511-67853b56-6559-4a0f-b4e5-4987db3b4d6d.mp4
+
+
+
