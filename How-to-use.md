@@ -4,7 +4,7 @@
 
 First set up the eyelids shading nodes as such.
 1. Replace Principled BSDF with the eyelids addon
-2. Then add a texture coordinate and mapping node
+2. Then add a texture coordinate and mapping node (Alternatively you can use the squidnodes eye transform)
 3. Connect the UV of the texture coordinate to the vector input
 4.Then take the output and put it into the 2 vector slots (I will get into the second one latter)
 ![image](https://user-images.githubusercontent.com/125368730/218757850-3209063e-54e4-4060-9a20-449c316079bc.png)
