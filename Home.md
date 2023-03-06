@@ -1,8 +1,8 @@
 # Welcome to the Eyelids-Squidnodes-Addoon wiki! 
 
-### **_You should already have squidnodes_** and it is assumed you know what and how to use squidnodes
+### **_You don't need squidnodes_** but it is assumed you do
 
-Installing is *simular* to squidnodes,
+Installing is *similar* to squidnodes,
 1. Download the *Eyelids addon.blend* file
 2. Save the file to somewhere that you can access easily
 3. Either create a new blend file, or open an existing one
