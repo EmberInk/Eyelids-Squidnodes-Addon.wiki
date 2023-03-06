@@ -41,7 +41,7 @@ well.
 * 0-3, where 0 is closed and 3 is fully open. 1 is squinting, 2 looks closed at first how ever it is just hidden (when the location on the mapping node =0)
 ### Left-right
 * Default is 0.5, increasing the value high enough will fully open the left eye and lowering will do vise versa.
-* L_R Offset is used to get and in-between of being fully opened and the opposite eye 
+* L_R Offset is used to get an in-between of being fully opened and the opposite eye 
 
 ## Demonstration 
 
