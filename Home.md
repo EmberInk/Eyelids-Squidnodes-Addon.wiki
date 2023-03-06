@@ -1,4 +1,4 @@
-# Welcome to the Eyelids-Squidnodes-Addoon wiki! 
+# Welcome to the Eyelids-Squidnodes-Add-on wiki! 
 
 ### **_You don't need squidnodes_** but it is assumed you do
 
