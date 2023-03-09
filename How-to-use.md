@@ -21,11 +21,11 @@ That's because we need to go to the eyelids material properties and change a few
 3. Change the Blend mode and shadow mode to Aplha clip
 4. Set the Clip Threshold anywhere from 0.025 to 0.4 though I recommend 0.1 (anything higher will make it fully transparent) 
 
-**_And there it should work now_**
-
 ### For Eevee
 1. Go to the materials settings and change the blend and shadow mode to Alpha clip
 2. Set the Clip Threshold anywhere from 0.025 to 0.4 though I recommend 0.1 (anything higher will make it fully transparent)
+
+**_And there it should work now with no input textures required_**
 
 # How to use
 ## Inputs
